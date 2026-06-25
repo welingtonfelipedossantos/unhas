@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Nail Designer profissional - Manicure, Pedicure, Alongamento em Gel e muito mais. Agende seu horário." />
+  <title>Isabela Moura · Nail Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div id="loader">
+    <div class="loader-inner">
+      <svg class="loader-brush" viewBox="0 0 200 8" xmlns="http://www.w3.org/2000/svg">
+        <path class="brush-path" d="M0 4 Q50 0 100 4 Q150 8 200 4" stroke="#D4AF7A" stroke-width="2" fill="none" />
+      </svg>
+      <span class="loader-name">Isabela Moura</span>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header id="header">
+    <div class="container header-inner">
+      <a href="#hero" class="logo">
+        <span class="logo-mark">✦</span>
+        <span class="logo-text">Isabela Moura</span>
+      </a>
+      <nav class="nav-desktop">
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#depoimentos">Avaliações</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contato" class="nav-cta">Agendar</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav class="nav-mobile" id="nav-mobile">
+      <a href="#sobre" class="mobile-link">Sobre</a>
+      <a href="#servicos" class="mobile-link">Serviços</a>
+      <a href="#galeria" class="mobile-link">Galeria</a>
+      <a href="#depoimentos" class="mobile-link">Avaliações</a>
+      <a href="#faq" class="mobile-link">FAQ</a>
+      <a href="#contato" class="mobile-link mobile-cta">Agendar Horário</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg">
+      <div class="hero-gradient"></div>
+      <div class="hero-particles" id="particles"></div>
+    </div>
+    <div class="container hero-content">
+      <div class="hero-badge reveal">✦ Nail Designer Certificada</div>
+      <h1 class="hero-title reveal">
+        Suas unhas,<br />
+        <em>sua obra de arte.</em>
+      </h1>
+      <p class="hero-sub reveal">
+        Beleza que vai além do esmalte — cada detalhe pensado para você<br class="desk-only" />
+        se sentir única, confiante e completamente cuidada.
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#contato" class="btn btn-primary">
+          <span>Agendar Horário</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="https://wa.me/5531999999999" target="_blank" rel="noopener" class="btn btn-whatsapp">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Falar no WhatsApp
+        </a>
+      </div>
+      <div class="hero-stats reveal">
+        <div class="stat">
+          <strong>8+</strong><span>anos de experiência</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <strong>2k+</strong><span>clientes atendidas</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <strong>5★</strong><span>avaliação média</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Role para explorar</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section id="sobre" class="section">
+    <div class="container sobre-grid">
+      <div class="sobre-image-wrap reveal-left">
+        <div class="sobre-img-frame">
+          <div class="sobre-img-placeholder">
+            <div class="img-decorative">
+              <span class="img-icon">💅</span>
+              <p>Foto da<br/>Profissional</p>
+            </div>
+          </div>
+          <div class="sobre-badge-float">
+            <span>✦</span>
+            <strong>Nail Designer</strong>
+            <small>Certificada</small>
+          </div>
+        </div>
+        <div class="sobre-exp-badge reveal">
+          <strong>8</strong>
+          <span>anos de<br/>expertise</span>
+        </div>
+      </div>
+      <div class="sobre-text reveal-right">
+        <p class="section-eyebrow">Sobre mim</p>
+        <h2 class="section-title">Apaixonada por transformar<br /><em>beleza em arte</em></h2>
+        <p class="sobre-desc">
+          Olá! Sou Isabela Moura, Nail Designer certificada com mais de 8 anos dedicados à arte das unhas. Minha jornada começou quando percebi que as unhas são muito mais do que acessório — são extensão da personalidade de cada mulher.
+        </p>
+        <p class="sobre-desc">
+          Formada pelas melhores escolas de nail art do Brasil, me especializei em técnicas premium como alongamento em gel, nail art detalhada e blindagem profissional. Cada atendimento é único porque você é única.
+        </p>
+        <div class="sobre-diferenciais">
+          <div class="diferencial">
+            <div class="dif-icon">🎓</div>
+            <div>
+              <strong>Formação Certificada</strong>
+              <span>Cursos nacionais e internacionais</span>
+            </div>
+          </div>
+          <div class="diferencial">
+            <div class="dif-icon">🧴</div>
+            <div>
+              <strong>Produtos Premium</strong>
+              <span>Marcas de alta qualidade</span>
+            </div>
+          </div>
+          <div class="diferencial">
+            <div class="dif-icon">✨</div>
+            <div>
+              <strong>Técnica Exclusiva</strong>
+              <span>Método próprio de aplicação</span>
+            </div>
+          </div>
+          <div class="diferencial">
+            <div class="dif-icon">❤️</div>
+            <div>
+              <strong>Atenção Total</strong>
+              <span>Atendimento 100% personalizado</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section id="servicos" class="section section-dark">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">O que ofereço</p>
+        <h2 class="section-title">Serviços <em>especializados</em></h2>
+        <p class="section-desc">Cada serviço desenvolvido com técnica profissional e produtos de alta qualidade para resultados que duram.</p>
+      </div>
+      <div class="services-grid">
+
+        <div class="service-card reveal">
+          <div class="service-icon">💎</div>
+          <h3>Alongamento em Gel</h3>
+          <p>Unhas longas e naturais com gel de alta qualidade. Resultado duradouro e resistente com aparência impecável.</p>
+          <div class="service-footer">
+            <span class="service-price">A partir de R$ 120</span>
+            <a href="https://wa.me/5531999999999" class="service-link">Agendar →</a>
+          </div>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">💅</div>
+          <h3>Manicure</h3>
+          <p>Cuidado completo das unhas das mãos com esmaltação perfeita, cutícula tratada e acabamento impecável.</p>
+          <div class="service-footer">
+            <span class="service-price">A partir de R$ 45</span>
+            <a href="https://wa.me/5531999999999" class="service-link">Agendar →</a>
+          </div>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">🌸</div>
+          <h3>Pedicure</h3>
+          <p>Tratamento completo dos pés com esfoliação, hidratação e esmaltação. Seus pés merecem o melhor cuidado.</p>
+          <div class="service-footer">
+            <span class="service-price">A partir de R$ 55</span>
+            <a href="https://wa.me/5531999999999" class="service-link">Agendar →</a>
+          </div>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">🛡️</div>
+          <h3>Blindagem</h3>
+          <p>Camada protetora sobre o esmalte comum para maior durabilidade e brilho intenso. Unhas protegidas por mais tempo.</p>
+          <div class="service-footer">
+            <span class="service-price">A partir de R$ 70</span>
+            <a href="https://wa.me/5531999999999" class="service-link">Agendar →</a>
+          </div>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">✨</div>
+          <h3>Esmaltação em Gel</h3>
+          <p>Esmalte em gel com duração de até 3 semanas sem lascar. Brilho intenso e cores vibrantes que não desbotam.</p>
+          <div class="service-footer">
+            <span class="service-price">A partir de R$ 85</span>
+            <a href="https://wa.me/5531999999999" class="service-link">Agendar →</a>
+          </div>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">🔄</div>
+          <h3>Manutenção</h3>
+          <p>Reequilíbrio do gel para manter suas unhas sempre perfeitas. Correção do crescimento e reaplicação precisa.</p>
+          <div class="service-footer">
+            <span class="service-price">A partir de R$ 80</span>
+            <a href="https://wa.me/5531999999999" class="service-link">Agendar →</a>
+          </div>
+        </div>
+
+        <div class="service-card reveal service-card-featured">
+          <div class="service-icon">🎨</div>
+          <h3>Nail Art</h3>
+          <p>Designs exclusivos e personalizados para suas unhas. Desde traços delicados até artes elaboradas e temáticas.</p>
+          <div class="service-footer">
+            <span class="service-price">A partir de R$ 30/unha</span>
+            <a href="https://wa.me/5531999999999" class="service-link">Agendar →</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERIA -->
+  <section id="galeria" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Portfólio</p>
+        <h2 class="section-title">Galeria de <em>trabalhos</em></h2>
+        <p class="section-desc">Cada foto conta uma história de dedicação e perfeição nos detalhes.</p>
+      </div>
+    </div>
+    <div class="gallery-wrapper reveal">
+      <button class="gallery-arrow gallery-prev" id="galleryPrev" aria-label="Anterior">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+      </button>
+      <div class="gallery-track-wrap">
+        <div class="gallery-track" id="galleryTrack">
+          <div class="gallery-item" data-index="0">
+            <div class="gallery-placeholder"><span>💅</span><p>Nail Art<br/>Floral</p></div>
+          </div>
+          <div class="gallery-item" data-index="1">
+            <div class="gallery-placeholder"><span>💎</span><p>Gel<br/>Nude</p></div>
+          </div>
+          <div class="gallery-item" data-index="2">
+            <div class="gallery-placeholder"><span>✨</span><p>Esmaltação<br/>Rose Gold</p></div>
+          </div>
+          <div class="gallery-item" data-index="3">
+            <div class="gallery-placeholder"><span>🌸</span><p>French<br/>Delicada</p></div>
+          </div>
+          <div class="gallery-item" data-index="4">
+            <div class="gallery-placeholder"><span>🎨</span><p>Nail Art<br/>Geométrica</p></div>
+          </div>
+          <div class="gallery-item" data-index="5">
+            <div class="gallery-placeholder"><span>🌟</span><p>Glitter<br/>Dourado</p></div>
+          </div>
+          <div class="gallery-item" data-index="6">
+            <div class="gallery-placeholder"><span>🦋</span><p>Nail Art<br/>Borboleta</p></div>
+          </div>
+          <div class="gallery-item" data-index="7">
+            <div class="gallery-placeholder"><span>💜</span><p>Ombré<br/>Roxo</p></div>
+          </div>
+        </div>
+      </div>
+      <button class="gallery-arrow gallery-next" id="galleryNext" aria-label="Próximo">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+      </button>
+    </div>
+    <div class="gallery-dots" id="galleryDots"></div>
+
+    <!-- LIGHTBOX -->
+    <div class="lightbox" id="lightbox">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Fechar">✕</button>
+      <button class="lightbox-prev" id="lightboxPrev" aria-label="Anterior">‹</button>
+      <div class="lightbox-content" id="lightboxContent"></div>
+      <button class="lightbox-next" id="lightboxNext" aria-label="Próximo">›</button>
+    </div>
+  </section>
+
+  <!-- BENEFÍCIOS -->
+  <section id="beneficios" class="section section-rose">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Por que me escolher</p>
+        <h2 class="section-title">Vantagens que fazem<br /><em>a diferença</em></h2>
+      </div>
+      <div class="benefits-grid">
+        <div class="benefit-card reveal">
+          <div class="benefit-icon-wrap">
+            <span class="benefit-icon">👑</span>
+          </div>
+          <h3>Atendimento Personalizado</h3>
+          <p>Cada cliente recebe atenção exclusiva. Entendo seu estilo e crio exatamente o que você sonhou.</p>
+        </div>
+        <div class="benefit-card reveal">
+          <div class="benefit-icon-wrap">
+            <span class="benefit-icon">🧴</span>
+          </div>
+          <h3>Materiais de Qualidade</h3>
+          <p>Trabalho somente com marcas premium nacionais e importadas para garantir resultado duradouro.</p>
+        </div>
+        <div class="benefit-card reveal">
+          <div class="benefit-icon-wrap">
+            <span class="benefit-icon">🌿</span>
+          </div>
+          <h3>Ambiente Confortável</h3>
+          <p>Espaço pensado para seu relaxamento, com música ambiente, aromas e aconchego em cada detalhe.</p>
+        </div>
+        <div class="benefit-card reveal">
+          <div class="benefit-icon-wrap">
+            <span class="benefit-icon">📅</span>
+          </div>
+          <h3>Agendamento Rápido</h3>
+          <p>Marque pelo WhatsApp em segundos. Confirmo sua data na hora e mantenho horários sempre pontuais.</p>
+        </div>
+        <div class="benefit-card reveal">
+          <div class="benefit-icon-wrap">
+            <span class="benefit-icon">🧼</span>
+          </div>
+          <h3>Higienização Profissional</h3>
+          <p>Protocolo rigoroso de esterilização e descarte de materiais. Sua saúde é minha prioridade.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section id="depoimentos" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Clientes felizes</p>
+        <h2 class="section-title">O que dizem sobre<br /><em>meu trabalho</em></h2>
+      </div>
+      <div class="testimonials-grid">
+
+        <div class="testimonial-card reveal">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"Fiz o alongamento em gel com a Isabela e fiquei absolutamente apaixonada! As unhas ficaram naturais, resistentes e lindas. Já indiquei para todas as minhas amigas."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">A</div>
+            <div>
+              <strong>Amanda S.</strong>
+              <span>Alongamento em Gel</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"Melhor nail designer que já fui! O atendimento é diferenciado, o espaço é lindo e o resultado da nail art superou minhas expectativas. Voltarei com certeza!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">C</div>
+            <div>
+              <strong>Camila R.</strong>
+              <span>Nail Art</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"A blindagem que fiz durou mais de 3 semanas sem nenhuma rachadura. Trabalho impecável, mãos de fada! O cuidado com a higienização também me passou total confiança."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">F</div>
+            <div>
+              <strong>Fernanda L.</strong>
+              <span>Blindagem</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"Ambiente maravilhoso, a Isabela é super atenciosa e profissional. Fiz pedicure e saí com os pés completamente renovados. Recomendo de olhos fechados!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">J</div>
+            <div>
+              <strong>Juliana M.</strong>
+              <span>Pedicure</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"Encontrei minha nail designer de confiança! A esmaltação em gel dura muito mais do que eu esperava e o acabamento é perfeito. Vale cada centavo!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">P</div>
+            <div>
+              <strong>Patrícia V.</strong>
+              <span>Esmaltação em Gel</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- HORÁRIOS -->
+  <section id="horarios" class="section section-dark">
+    <div class="container horarios-wrap">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Disponibilidade</p>
+        <h2 class="section-title">Horários de <em>atendimento</em></h2>
+      </div>
+      <div class="horarios-grid reveal">
+        <div class="horario-row">
+          <span class="horario-dia">Segunda-feira</span>
+          <span class="horario-linha"></span>
+          <span class="horario-tempo">09h às 18h</span>
+        </div>
+        <div class="horario-row">
+          <span class="horario-dia">Terça-feira</span>
+          <span class="horario-linha"></span>
+          <span class="horario-tempo">09h às 18h</span>
+        </div>
+        <div class="horario-row">
+          <span class="horario-dia">Quarta-feira</span>
+          <span class="horario-linha"></span>
+          <span class="horario-tempo">09h às 18h</span>
+        </div>
+        <div class="horario-row">
+          <span class="horario-dia">Quinta-feira</span>
+          <span class="horario-linha"></span>
+          <span class="horario-tempo">09h às 20h</span>
+        </div>
+        <div class="horario-row">
+          <span class="horario-dia">Sexta-feira</span>
+          <span class="horario-linha"></span>
+          <span class="horario-tempo">09h às 20h</span>
+        </div>
+        <div class="horario-row">
+          <span class="horario-dia">Sábado</span>
+          <span class="horario-linha"></span>
+          <span class="horario-tempo">08h às 16h</span>
+        </div>
+        <div class="horario-row horario-fechado">
+          <span class="horario-dia">Domingo</span>
+          <span class="horario-linha"></span>
+          <span class="horario-tempo fechado">Fechado</span>
+        </div>
+      </div>
+      <div class="horarios-note reveal">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+        Agendamento obrigatório. Consulte disponibilidade pelo WhatsApp.
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCALIZAÇÃO -->
+  <section id="contato" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Onde estou</p>
+        <h2 class="section-title">Localização & <em>Contato</em></h2>
+      </div>
+      <div class="location-grid">
+        <div class="location-info reveal-left">
+          <div class="location-item">
+            <div class="loc-icon">📍</div>
+            <div>
+              <strong>Endereço</strong>
+              <p>Rua das Flores, 123 — Bairro Jardim<br/>Belo Horizonte, MG — CEP 30000-000</p>
+            </div>
+          </div>
+          <div class="location-item">
+            <div class="loc-icon">📱</div>
+            <div>
+              <strong>WhatsApp</strong>
+              <p><a href="https://wa.me/5531999999999">(31) 9 9999-9999</a></p>
+            </div>
+          </div>
+          <div class="location-item">
+            <div class="loc-icon">📸</div>
+            <div>
+              <strong>Instagram</strong>
+              <p><a href="https://instagram.com/isabelamouranails" target="_blank">@isabelamouranails</a></p>
+            </div>
+          </div>
+          <a href="https://wa.me/5531999999999" target="_blank" rel="noopener" class="btn btn-primary btn-full">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Agendar pelo WhatsApp
+          </a>
+        </div>
+        <div class="location-map reveal-right">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3751.4897065994287!2d-43.93519!3d-19.92083!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTnCsDU1JzE1LjAiUyA0M8KwNTYnMDYuNyJX!5e0!3m2!1spt-BR!2sbr!4v1620000000000!5m2!1spt-BR!2sbr"
+            width="100%" height="380" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade" title="Localização no mapa">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section section-rose">
+    <div class="container faq-wrap">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Dúvidas</p>
+        <h2 class="section-title">Perguntas <em>frequentes</em></h2>
+      </div>
+      <div class="faq-list reveal">
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Quanto tempo dura o alongamento em gel?</span>
+            <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>O alongamento em gel tem duração média de 3 a 4 semanas antes de precisar de manutenção. Com os cuidados corretos — evitar contato prolongado com água quente, usar luvas para atividades domésticas e hidratação diária — a durabilidade é ainda maior.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Preciso fazer agendamento prévio?</span>
+            <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Sim, o agendamento prévio é obrigatório para garantir um atendimento exclusivo e sem espera. Agende pelo WhatsApp e em minutos confirmamos seu horário. Não trabalho com encaixes de última hora para preservar a qualidade do seu atendimento.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Qual a diferença entre blindagem e esmaltação em gel?</span>
+            <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>A blindagem é aplicada sobre o esmalte comum para proteger e aumentar a durabilidade. Já a esmaltação em gel usa produtos específicos curados em cabine UV/LED, com duração de 2 a 3 semanas sem lascar. A esmaltação em gel tem brilho mais intenso e acabamento mais uniforme.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Os materiais são seguros e higienizados?</span>
+            <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Absolutamente. Sigo protocolos rigorosos de esterilização com autoclaving de todos os materiais metálicos. Palitos, lixas e demais materiais descartáveis são usados uma única vez. Minha maior prioridade é a sua saúde e segurança.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Posso levar referências de nail art?</span>
+            <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Pode e deve! Amo quando as clientes chegam com referências do que sonham. Traga fotos do Instagram, Pinterest ou qualquer inspiração. Quanto mais detalhes você compartilhar, mais próximo do seu desejo será o resultado final.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Quais formas de pagamento são aceitas?</span>
+            <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Aceito Pix (com desconto especial), cartões de débito e crédito (todas as bandeiras), dinheiro. Para cartão de crédito, parcelamento disponível em até 3x sem juros para serviços acima de R$ 150.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section id="cta-final" class="section section-cta">
+    <div class="container cta-content reveal">
+      <p class="section-eyebrow" style="color: rgba(255,255,255,0.7)">Pronta para se cuidar?</p>
+      <h2 class="cta-title">Agende seu horário<br /><em>e transforme</em> suas unhas</h2>
+      <p class="cta-desc">Vagas limitadas por semana para garantir qualidade e exclusividade no seu atendimento.</p>
+      <div class="cta-actions">
+        <a href="https://wa.me/5531999999999" target="_blank" rel="noopener" class="btn btn-white">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Quero Agendar Agora
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#hero" class="logo">
+          <span class="logo-mark">✦</span>
+          <span class="logo-text">Isabela Moura</span>
+        </a>
+        <p class="footer-tagline">Nail Designer Certificada</p>
+        <p class="footer-address">Rua das Flores, 123 — Bairro Jardim<br/>Belo Horizonte, MG</p>
+      </div>
+      <div class="footer-links">
+        <h4>Navegação</h4>
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#depoimentos">Avaliações</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <div class="footer-contact">
+        <h4>Contato</h4>
+        <a href="https://wa.me/5531999999999" target="_blank">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          (31) 9 9999-9999
+        </a>
+        <a href="https://instagram.com/isabelamouranails" target="_blank">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          @isabelamouranails
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Isabela Moura · Nail Designer. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- FLOATING ELEMENTS -->
+  <a href="https://wa.me/5531999999999" target="_blank" rel="noopener" class="whatsapp-float" aria-label="WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <span class="whatsapp-pulse"></span>
+  </a>
+
+  <button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
